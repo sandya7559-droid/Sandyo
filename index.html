@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Practice My Website</title>
+</head>
+<body>
+<header>
+<h1>WebVerse Institute</h1>
+<p>HTML • CSS • JavaScript</p>
+</header>
+<nav>
+<a href="#">Home</a>
+<a href="#">About</a>
+<a href="#">Contact</a>
+</nav>
+<section>
+<div class="card">
+  <centre>
+    <h1>About this frontend Development</h1>
+    <p>Frontend development is the creation of a website that you interact with directly (client-side). It is the development of everything on a website that you experience including icons</p>
+      <h2>List Example</h2>
+<ul>
+<li>HTML</li>
+<li>CSS</li>
+<li>JavaScript</li>
+</ul>
+</div>
+<div class="card">
+<img src="https://i.ytimg.com/vi/7C4dv8vuwEk/maxresdefault.jpg" width="500">
+</div>
+<div class="card">
+<h2>Table</h2>
+<table border="1">
+<tr>
+<th>Name</th>
+<th>Course</th>
+</tr>
+<tr>
+<td>Sandya</td>
+<td>Web Dev</td>
+<tr>
+  <td>Shareefa</td>
+   <td>Web Dev</td>
+</tr>
+</table>
+</div>
+<div class="card">
+<h2>Form</h2>
+<form onsubmit="return showMessage()">
+<label>Name:</label><br>
+<input type="text" id="name"><br><br>
+<label>Gender:</label><br>
+<input type="radio" name="g"> Male
+<input type="radio" name="g"> Female<br><br>
+<label>Skills:</label><br>
+<input type="checkbox"> HTML
+<input type="checkbox"> CSS
+<input type="checkbox"> JS<br><br>
+<label>Country:</label><br>
+<select>
+<option>India</option>
+<option>USA</option>
+<option>UK</option>
+</select><br><br>
+<button type="submit">Submit</button>
+</form>
+  </div>
+</section>
+<footer>
+
+© 2026 My Website
+  contact 7358453898
+  sandya0330@gmail.com
+
+</footer>
+<script>
+function showMessage(){
+var n = document.getElementById("name").value;
+if(n==""){
+alert("Please enter name");
+return false;
+}
+alert("Welcome " + n);
+return true;
+}
+</script>
+</body>
+</html>
